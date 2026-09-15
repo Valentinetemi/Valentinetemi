@@ -1,27 +1,40 @@
-# Hi, I'm Temiloluwa Valentine 👋🏾
+### Hi, I'm Temiloluwa Valentine 👋🏾
 
-### Computer Vision & AI Engineer
+How are you doing? :)
 
-I build intelligent systems that **see, understand, remember, and interact with the physical world**.
+I'm a Computer Vision & AI Engineer who loves building systems that **see, understand, remember, and interact with the physical world**.
 
-Currently exploring **computer vision, embodied AI, persistent world memory, accessibility AI, and robotics**.
+I also take on selected freelance work in **AI, computer vision, and full-stack product development**.
 
-Final-year Computer Science student · CGPA: **4.89/5.00**
+Lately, I've been especially curious about one question:
 
----
+> **What would it take for AI to not just see the world, but actually remember it?**
 
-## 🔬 What I'm Building
+That question has pulled me deeper into **computer vision, embodied AI, persistent world memory, accessibility AI, and robotics**.
 
-### 🧠 Physical Memory
-An experimental perception + memory system for embodied AI.
+I'm also a final-year Computer Science student with a CGPA of **4.89/5.00**.
 
-Instead of only asking:
+### 🔬 What I'm Building
+
+### Physical Memory
+
+This is probably the project I'm most obsessed with right now.
+
+Most vision systems can answer:
 
 > "What object is in this frame?"
 
-I'm exploring:
+But I'm more interested in questions like:
 
-> "Is this the same physical object I saw earlier, where was it, what changed, and what should an intelligent system remember about it?"
+> "Is this the same physical object I saw earlier?"
+>
+> "Where was it before?"
+>
+> "What changed?"
+>
+> "What should an intelligent system remember about it?"
+
+I'm building an experimental perception + memory system for embodied AI around that idea.
 
 Current work includes:
 
@@ -36,57 +49,67 @@ Current work includes:
 
 **Stack:** Python · OpenCV · YOLO11 · C++ · DINOv2 · Depth Anything V2 · SQLite
 
----
 
 ### 🤟🏾 ỌWỌ-AI — Nigerian Sign Language Accessibility Project
-AI-powered sign-language recognition system being developed for Nigerian Sign Language accessibility.
-  98.43% classification accuracy on the current ASL-based prototype
-  28 sign classes
-  MediaPipe hand landmarks
-  XGBoost / Random Forest
-  landmark representation using just 63 coordinates
-  lightweight, real-time, and skin-tone agnostic by design.
-  
+
+ỌWỌ-AI is an accessibility project focused on sign-language recognition.
+
 The current recognition pipeline was first validated on ASL classes and is now being adapted toward Nigerian Sign Language data and real-world field validation.
-ỌWỌ-AI received the YouthMADE Festival Amplify Grant to support further development and field validation.
+
+A few technical details:
+
+- **98.43% classification accuracy** on the current ASL-based prototype
+- 28 sign classes
+- MediaPipe hand landmarks
+- XGBoost / Random Forest
+- landmark representation using just **63 coordinates**
+- lightweight, real-time, and skin-tone agnostic by design
+
+ỌWỌ-AI received the **YouthMADE Festival Amplify Grant** to support further development and field validation.
+
 [View project →](https://github.com/Valentinetemi/asl-sign-detection-mediapipe-rf)
 
----
+
 
 ### ♻️ TracelyAI
-Computer-vision system exploring intelligent waste detection and robotic manipulation.
+
+A computer-vision system exploring intelligent waste detection and robotic manipulation.
 
 Built with:
 
 - YOLOv8
-- custom Nigerian waste dataset
+- a custom Nigerian waste dataset
 - Webots
 - UR robotic arms
 - Robotiq gripper simulation
-- perception-to-manipulation pipeline
+- a perception-to-manipulation pipeline
 
----
+
 
 ### 🧬 AfriGen
-Synthetic-data infrastructure for African AI.
 
-AfriGen generates statistically grounded synthetic African datasets using real-world public-health indicators and provides tools for validation, governance and ML-readiness analysis.
+AfriGen started from a question I kept coming back to:
+
+> What happens when AI systems are trained on data that does not really represent the people they are being built for?
+
+It's a synthetic-data infrastructure project focused on African AI.
+
+AfriGen generates statistically grounded synthetic African datasets using real-world public-health indicators and provides tools for validation, governance, and ML-readiness analysis.
 
 **Stack:** Next.js · TypeScript · Gemini · OpenMetadata · WHO / World Bank data
 
----
 
-## 🏆 Selected Highlights
+### 🏆 A Few Things I'm Proud Of
 
 - 🥇 **1st Place — Girls in STEM: AI for Social Good Hackathon**
 - 🏆 **Best Use of Google AI — DEV Community Challenge**
 - 🌍 **YouthMADE Festival Amplify Grant Recipient**
-- Built and shipped AI / computer-vision projects across accessibility, healthcare, agriculture and robotics
+- Built and shipped AI / computer-vision projects across accessibility, healthcare, agriculture, and robotics
 - Currently researching persistent memory for embodied AI systems
 
----
 
-## 🛠️ Technical Stack
+
+### 🛠️ Things I Build With
 
 ### AI / Computer Vision
 ![Python](https://img.shields.io/badge/Python-3.12-blue?style=flat&logo=python)
@@ -102,25 +125,29 @@ AfriGen generates statistically grounded synthetic African datasets using real-w
 ![Next.js](https://img.shields.io/badge/Next.js-black?style=flat&logo=nextdotjs)
 ![FastAPI](https://img.shields.io/badge/FastAPI-black?style=flat&logo=fastapi)
 
-### Robotics / Simulation
-Webots · UR3e / UR5e · Robotiq 2F-140
 
----
 
-## ✍🏾 Writing
+### ✍🏾 My Writing & Research Notes
 
+Sometimes I write about the things I'm building, the papers I'm reading, and the questions that refuse to leave my head.
+
+- [Can AI Remember What It Sees?](https://medium.com/@temiloluwaval/can-ai-remember-what-it-sees-18065a3ec368)
 - [I Replaced 87,000 Images with 63 Numbers](https://temiloluwaval.medium.com/i-replaced-87-000-images-with-63-numbers-heres-how-i-built-a-sign-language-detector-404f73b3c3aa)
 - [Why I Chose 63 Numbers Over Millions of Pixels](https://temiloluwaval.medium.com/why-i-chose-63-numbers-over-millions-of-pixels-landmarks-vs-cnn-for-sign-detection-14e0f75a9v2f7)
 
----
 
-## 🌍 Find Me
+
+### 🌍 Find Me
+
+If you're working on computer vision, embodied AI, robotics, accessibility, or something weird and ambitious, say hi.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](YOUR_LINKEDIN_URL)
 [![Medium](https://img.shields.io/badge/Medium-black?style=flat&logo=medium)](https://temiloluwaval.medium.com)
 [![X](https://img.shields.io/badge/X-black?style=flat&logo=x)](https://x.com/temivalentine_)
 
----
+I'm also open to selected freelance projects involving **AI, computer vision, and product engineering**.
+
+
 
 ### Currently exploring
 
