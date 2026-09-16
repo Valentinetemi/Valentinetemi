@@ -16,7 +16,7 @@ I'm also a final-year Computer Science student with a CGPA of **4.89/5.00**.
 
 ### 🔬 What I'm Building
 
-### Physical Memory
+ 🧠 Digital Hippocampus
 
 This is probably the project I'm most obsessed with right now.
 
@@ -24,7 +24,9 @@ Most vision systems can answer:
 
 > "What object is in this frame?"
 
-But I'm more interested in questions like:
+But memory problems are much harder than detection.
+
+I'm more interested in questions like:
 
 > "Is this the same physical object I saw earlier?"
 >
@@ -32,22 +34,30 @@ But I'm more interested in questions like:
 >
 > "What changed?"
 >
-> "What should an intelligent system remember about it?"
+> "What happened while I wasn't paying attention?"
+>
+> "Can the system recover context when I forget?"
 
-I'm building an experimental perception + memory system for embodied AI around that idea.
+I'm building an experimental **external memory system for the physical world**, inspired by the role episodic memory plays in helping us connect what happened, where it happened, and when.
+
+The long-term goal is to explore whether AI can help people with memory impairment recover everyday context without pretending to know things it is uncertain about.
 
 Current work includes:
 
 - real-time object perception
-- persistent object identity
+- persistent physical-object identity
 - appearance-based re-identification
 - spatial observations
 - episodic memory
-- object state/history tracking
+- object state and history tracking
 - depth estimation
-- long-term physical-world reasoning
+- uncertainty-aware identity decisions
+- reasoning over physical-world history
+- context reconstruction from past observations
 
 **Stack:** Python · OpenCV · YOLO11 · C++ · DINOv2 · Depth Anything V2 · SQLite
+
+> I'm treating this as a long-term research and engineering project, not just a demo. Reliability, uncertainty, and trustworthy memory matter more to me than making the system look intelligent when it isn't.
 
 
 ### 🤟🏾 ỌWỌ-AI — Nigerian Sign Language Accessibility Project
