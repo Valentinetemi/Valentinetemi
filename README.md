@@ -1,7 +1,5 @@
 ### Hi, I'm Temiloluwa Valentine 👋🏾
 
-How are you doing? :)
-
 I'm a Computer Vision & AI Engineer who loves building systems that **see, understand, remember, and interact with the physical world**.
 
 I also take on selected freelance work in **AI, computer vision, and full-stack product development**.
